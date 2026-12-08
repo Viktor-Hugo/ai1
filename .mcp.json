@@ -11,7 +11,7 @@
       "url": "https://api.githubcopilot.com/mcp/",
       "headers": {
         "Authorization": "Bearer ${AI1_GITHUB_PAT}",
-        "X-MCP-Toolsets": "issues,pull_requests"
+        "X-MCP-Tools": "issue_read,issue_write,pull_request_read"
       },
       "tools": ["issue_read", "issue_write", "pull_request_read"]
     }
